@@ -45,8 +45,11 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1500" height="712" alt="image" src="https://github.com/user-attachments/assets/c473f6e1-6195-4958-89f7-cc16d2c37a6d" />
+
+
+### Name:Santhosh p
+### Register Number:26012358
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
